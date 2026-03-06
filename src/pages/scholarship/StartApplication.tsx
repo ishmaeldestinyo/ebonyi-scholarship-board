@@ -230,6 +230,7 @@ export default function StartApplication() {
                 placeholder="Institution of Award (Optional)"
                 value={form.institutionOfAward}
                 onChange={(e) => handleChange('institutionOfAward', e.target.value)}
+                required={true}
               />
             </motion.div>
           </AnimatePresence>
@@ -324,7 +325,7 @@ export default function StartApplication() {
                 <ReviewItem label="Local Govt Area" value={form.lga} />
                 <ReviewItem label="Course of Study" value={form.courseOfStudy} />
                 <ReviewItem label="Present Qualification" value={form.presentQualification} />
-                <ReviewItem label="Desired Program" value={form.qualificationDesired} />
+                <ReviewItem label="Program" value={form.qualificationDesired} />
                 <ReviewItem label="Institution of Award" value={form.institutionOfAward} />
                 <ReviewItem label="Phone Number" value={form.phoneNumber} />
 
